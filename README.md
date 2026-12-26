@@ -1,9 +1,9 @@
 # Hi, I'm Omar Osama 👋
 
-**Back-end engineer focused on airline & travel integrations** — GDS (Amadeus, Galileo), NDC and airline APIs, unified under clean, scalable .NET back ends.
+**Back-end engineer** who enjoys building clean, scalable systems and learning whatever a problem needs.
 
-- ✈️ Building flight search, booking and ancillaries integrations at **Sheen Information Technology**
 - 🏗️ Modular monoliths, clean architecture, vertical slice, microservices, CQRS
+- 🔌 Experience with third-party and API integrations, including travel/airline systems (GDS, NDC) and payment gateways
 - 🎓 B.Sc. Computer Science & IT, Cairo University (2026)
 - 📫 [LinkedIn](https://linkedin.com/in/omarosamah)
 
@@ -28,12 +28,11 @@
 
 **Also:** SignalR · EF Core · Dapper · MediatR · MassTransit · Rebus · MinIO · YARP · OpenSearch · OAuth2 · DDD · TDD · Jira
 
-## Domain: airline & travel integrations
+## What I work on
 
-- Flight search, booking, passenger details and ancillaries across **GDSs and NDC** providers
-- A unified flight-booking interface so consumers integrate once instead of per airline
-- B2B booking management systems and a B2C booking platform
-- Payment gateway integrations
+- Back-end APIs and integrations: REST, messaging and third-party providers, including GDS/NDC airline systems and payment gateways
+- Real-time features, search and background processing
+- Containerized deployments and CI/CD (Docker, GitHub Actions, Azure Pipelines)
 
 ## Featured projects
 
