@@ -27,22 +27,3 @@
 ![Linux](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
 
 **Also:** SignalR · EF Core · Dapper · MediatR · MassTransit · Rebus · MinIO · YARP · OpenSearch · OAuth2 · DDD · TDD · Jira
-
-## What I work on
-
-- Back-end APIs and integrations: REST, messaging and third-party providers, including GDS/NDC airline systems and payment gateways
-- Real-time features, search and background processing
-- Containerized deployments and CI/CD (Docker, GitHub Actions, Azure Pipelines)
-
-## Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| **TripOut** (graduation project) | Travel marketplace back end: group trips, guide bidding, real-time chat, notifications, payments. Modular monolith, 5 modules. | ASP.NET Core 10, PostgreSQL/PostGIS, SignalR, Rebus, RabbitMQ, MinIO |
-| **Shopzawy** | Modular e-commerce back end with CQRS, permission-based access and message-based module communication. | ASP.NET Core, PostgreSQL, Docker, Redis, MediatR, MassTransit |
-| **Roomie** | Roommate and housing finder with geo-search, catalogue filters and Keycloak auth. | ASP.NET, PostgreSQL, Redis, Keycloak |
-| **ROCK Loyalty System** | Points-per-transaction loyalty system with voucher generation and notifications. | Angular, ASP.NET Core, SQL Server |
-| **College Management System** | Monolithic back end with auth, course content, quizzes and progress tracking, covered by JUnit tests. | Spring Boot, MySQL, Hibernate |
-| **URL Shortener** | Short-code URL service with redirection API. | ASP.NET Core, SQLite |
-
-<!-- TODO: link each project to its repo once the repo names are known -->
